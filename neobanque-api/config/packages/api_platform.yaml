@@ -1,0 +1,16 @@
+api_platform:
+    title: 'API Néobanque'
+    description: 'API REST pour la néobanque — projet final SQL'
+    version: '1.0.0'
+    defaults:
+        stateless: true
+        cache_headers:
+            vary: ['Content-Type', 'Authorization', 'Origin']
+        pagination_enabled: true
+        pagination_items_per_page: 20
+        pagination_maximum_items_per_page: 100
+        pagination_client_items_per_page: true
+    formats:
+        jsonld: ['application/ld+json']
+        json: ['application/json']
+        html: ['text/html']
